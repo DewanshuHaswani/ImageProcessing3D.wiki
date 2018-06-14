@@ -1,1 +1,1 @@
-Welcome to the newPc wiki!
+Welcome to the ImageProcessing3D wiki!
